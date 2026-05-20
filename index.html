@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Budget Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Personal Budget Tracker</h1>
+
+        <div class="form">
+
+            <input type="number" id="amount" placeholder="Enter Amount">
+
+            <input type="text" id="description" placeholder="Description">
+
+            <select id="category">
+                <option>Food</option>
+                <option>Transportation</option>
+                <option>School</option>
+                <option>Entertainment</option>
+                <option>Savings</option>
+                <option>Others</option>
+            </select>
+
+            <div class="buttons">
+                <button onclick="addTransaction('Allowance')">
+                    Add Allowance
+                </button>
+
+                <button onclick="addTransaction('Expense')">
+                    Add Expense
+                </button>
+            </div>
+        </div>
+
+        <h2 id="balance">Balance: ₱0.00</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Type</th>
+                    <th>Amount</th>
+                    <th>Category</th>
+                    <th>Description</th>
+                </tr>
+            </thead>
+
+            <tbody id="tableBody"></tbody>
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
